@@ -14,6 +14,8 @@ public class LibraryEvent {
         this.member = member;
     }
 
+    
+
     public Type getType()        { return type; }
     public LibraryItem getItem() { return item; }
     public Member getMember()    { return member; }
