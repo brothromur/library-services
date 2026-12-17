@@ -1,5 +1,5 @@
-// STRATEGY (Context) - Person 2 owns this file.
-// Only the parts the State classes need are written.
+import java.time.LocalDate;
+
 public class Member {
 
     private final String id;
@@ -9,7 +9,9 @@ public class Member {
     public Member(String id, String name, BorrowingPolicy policy) {
         this.id = id;
         this.name = name;
-        this.policy = policy;
+        if (policy != null) {
+            this.policy = policy;
+        }
     }
 
     public String getId() {
@@ -20,8 +22,21 @@ public class Member {
         return name;
     }
 
-    // TODO (Person 2): void setPolicy(BorrowingPolicy policy)
-    // TODO (Person 2): boolean canBorrow(LibraryItem item, int activeLoans)
-    // TODO (Person 2): LocalDate dueDate(LibraryItem item, LocalDate from)
-    // TODO (Person 2): String getPolicyName()
+    public void setPolicy(BorrowingPolicy policy) {
+        if (policy != null) {
+            this.policy = policy;
+        }
+    }
+
+    public boolean canBorrow(LibraryItem item, int activeLoans) {
+        return policy.canBorrow(item, activeLoans);
+    }
+
+    public LocalDate dueDate(LibraryItem item, LocalDate from) {
+        return policy.dueDate(item, from);
+    }
+
+    public String getPolicyName() {
+        return policy.getName();
+    }
 }

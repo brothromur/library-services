@@ -1,8 +1,9 @@
-// STRATEGY - Person 2 owns this file.
-// It exists now only so that Member compiles.
+import java.time.LocalDate;
+
 public interface BorrowingPolicy {
 
-    // TODO (Person 2) 
-    // TODO (Person 2) 
-    // TODO (Person 2)
+    // activeLoans = how many items the member has on loan right now
+    boolean canBorrow(LibraryItem item, int activeLoans);
+    LocalDate dueDate(LibraryItem item, LocalDate from);
+    String getName();
 }
