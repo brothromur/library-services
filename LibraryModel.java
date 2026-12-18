@@ -88,6 +88,10 @@ public class LibraryModel implements Subject {
     public void reserveItem(String memberId, String itemId) {
         Member m = findMember(memberId);
         LibraryItem item = findItem(itemId);
+        
+        if (!m.canBorrow(item, 0)) {
+           throw new IllegalArgumentException( "Member is not allowed to reserve this item" );
+        }
         item.reserve(m);                           // State pattern may reject (throws)
         notifyObservers(new LibraryEvent(LibraryEvent.Type.RESERVED, item, m));
     }

@@ -10,6 +10,7 @@ public class Main {
         // Observer: everything that reacts when the model changes.
         model.registerObserver(view);
         model.registerObserver(auditLog);
+
         // Adapter: the campus messenger joins as an observer through its adapter.
         model.registerObserver(new MessengerAdapter(new CampusMessenger()));
 
