@@ -4,24 +4,20 @@ A console Java application for managing the circulation of library items: a cata
 reference items, member registration, borrowing and returning, and reservations with a waiting list.
 It is built around six design patterns: **MVC, Strategy, Observer, State, Command and Adapter**.
 
-## Team
 
-| | |
-|---|---|
-| **Assigned scenario** | **A — Library Services** |
+ **Assigned scenario** | **A — Library Services** 
 
 | Member | Student ID |
 |---|---|
-| `<Mona Walid>` | `<2300446>` |
-| `<Sohila Samir>` | `<2300117>` |
-| `<Seid Eldin Hossam>` | `<2300373>` |
-| `<Omar Wael Abdallah>` | `<2300152>` |
-| `<Mina Emad Ibrahim>` | `<2300470>` |
+| `Mona Walid` | `2300446` |
+| `Sohila Samir` | `2300117` |
+| `Seid Eldin Hossam` | `2300373` |
+| `Omar Wael Abdallah` | `2300152` |
+| `Mina Emad Ibrahim` | `2300470` |
 
 ## Java version
 
-- **Java 11 or newer** .
-- Tested with **JDK 25**.
+- **Java 11 or newer** 
 - No external libraries, database or network access are needed.
 
 ## How to run
